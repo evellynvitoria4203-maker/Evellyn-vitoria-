@@ -1,0 +1,32 @@
+# Site acessível sobre Tropicália
+
+## Sobre
+Este projeto é uma refatoração de um site com foco em acessibilidade, utilizando HTML, CSS e JavaScript. O objetivo é garantir que todos os usuários, independentemente de suas limitações, possam navegar e interagir com o conteúdo de forma eficiente.
+
+## Recursos de acessibilidade
+- **Menu de acessibilidade fixo** no canto superior direito da tela.
+- **Botão de acessibilidade rotativo** que exibe ou oculta as opções.
+- **Botões A+ e A-** para aumentar ou diminuir o tamanho da fonte.
+- **Classes personalizadas** para posicionamento, rotação e apresentação em lista.
+- **Interação via JavaScript** para alternar visibilidade e estilos.
+- **Uso de `aria` e elementos semânticos** para melhorar a navegação por leitores de tela.
+
+## Tecnologias utilizadas
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- ScrollReveal.js
+- VS Code
+
+## Como funciona o menu de acessibilidade
+
+### HTML
+```html
+<div id="acessibilidade" class="menu-acessibilidade">
+  <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao">acessibilidade</button>
+  <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+    <button id="aumentar-fonte" class="btn btn-primary fw-bold">A+</button>
+    <button id="diminuir-fonte" class="btn btn-primary fw-bold">A-</button>
+  </div>
+</div>

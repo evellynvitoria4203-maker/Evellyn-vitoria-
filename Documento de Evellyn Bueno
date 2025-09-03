@@ -1,0 +1,22 @@
+document.addEventListener('DOMContentLoaded', function () {
+  const botaoDeAcessibilidade = document.getElementById('botao-acessibilidade');
+  const opcoesDeAcessibilidade = document.getElementById('opcoes-acessibilidade');
+  const conteudo = document.getElementById('conteudo');
+
+  botaoDeAcessibilidade.addEventListener('click', function () {
+    botaoDeAcessibilidade.classList.toggle('rotacao-botao');
+    opcoesDeAcessibilidade.classList.toggle('apresenta-lista');
+  });
+
+  document.getElementById('aumentar-fonte').addEventListener('click', function () {
+    let tamanhoAtual = window.getComputedStyle(conteudo).fontSize;
+    let novoTamanho = parseFloat(tamanhoAtual) + 2;
+    conteudo.style.fontSize = novoTamanho + 'px';
+  });
+
+  document.getElementById('diminuir-fonte').addEventListener('click', function () {
+    let tamanhoAtual = window.getComputedStyle(conteudo).fontSize;
+    let novoTamanho = parseFloat(tamanhoAtual) - 2;
+    conteudo.style.fontSize = novoTamanho + 'px';
+  });
+});
